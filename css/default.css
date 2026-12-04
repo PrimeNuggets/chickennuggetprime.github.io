@@ -525,3 +525,108 @@ footer {
         align-items: center;
     }
 }
+
+.project-video,
+.media-slide iframe {
+    aspect-ratio: 16 / 9;
+}
+
+.media-slide img {
+    object-fit: contain;
+}
+
+/* Keep hidden highlight cards out of layout and keyboard navigation. */
+.highlight-stage > .project-card[hidden] {
+    display: none;
+}
+
+.highlight-stage {
+    min-width: 0;
+}
+
+#highlight-projects {
+    padding: 1rem;
+    border: 1px solid rgba(255, 128, 0, 0.4);
+    border-radius: 20px;
+    background: linear-gradient(180deg, rgba(255, 128, 0, 0.09), transparent 45%);
+}
+
+.highlight-controls {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 1rem;
+}
+
+.highlight-button {
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--bg);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.highlight-button:hover {
+    background: var(--accent-soft);
+}
+
+.highlight-button:focus-visible,
+.highlight-indicator:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 4px;
+}
+
+.highlight-button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.highlight-indicators {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+}
+
+.highlight-indicator {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.highlight-indicator::after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    background: var(--accent-dark);
+    transition: width 0.15s ease;
+}
+
+.highlight-indicator[aria-pressed="true"]::after {
+    width: 28px;
+    background: var(--accent);
+}
+
+@media (max-width: 600px) {
+    #highlight-projects {
+        padding: 0.65rem;
+    }
+
+    .highlight-controls {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.65rem;
+    }
+
+    .highlight-controls .media-caption {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+}

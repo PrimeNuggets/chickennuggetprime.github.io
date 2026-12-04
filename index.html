@@ -14,126 +14,16 @@
 
 		<main>
 			<h2 id="about">About Me</h2>
-			<p>
-				I am an aspiring Systems Designer with a strong programming passion for creating engaging and immersive experiences. Most of my public projects are school-related with the exception of <a href="https://www.elecbyte.com/mugendocs/mugen.html" target="_blank" rel="noopener noreferrer">MUGEN</a> content I create as a hobby. My public MUGEN content is published primarily on my <a href="https://mugenarchive.com/forums/member.php?222603-Chickennuggetprime" target="_blank" rel="noopener noreferrer">MugenArchive</a> account and <a href="patreon.com/PrimeNuggets" target="_blank" rel="noopener noreferrer">Patreon</a> that currently has a follower count of 33. Though my following is less on MugenArchive, my reach is a lot greater in the community.<br><br>
-
-				A lot of what I focus on in my designs is combat systems, i.e.: entity stats, leveling mechanics, pathfinding AI, combat AI, etc. These systems are my preference to manage because I love to see my creations not only move from point A to point B. But to do so with a purpose.<br>
-				One other major thing I focus on is the design of the system itself. Things like the UI, physics, controls, etc. While less of a preference, I do like to spend a large amount of time making sure the framework of my game feels smooth or simple for a player to manage.
-			</p>
-			<!-- Highlight 2-3 best projects here -->
+			<p id="about-content"></p>
 			<h2 id="highlights">Highlights</h2>
-			<section class="project-subsection">
-				<article class="project-card">
-					<div class="project-header">
-						<div>
-							<h4>Catnip Criminal</h4>
-							<p class="project-subtitle">Solo | Unity 2D | 1-week sprint</p>
-						</div>
-						<span class="project-year">2024</span>
-					</div>
-					<p class="project-description">
-						As my first public 2D game, there was a lot that I learned from this, but also a lot that I feel went well. Namely, the 2 standard enemies that can be encountered on each level. I feel that their AI, detection ranges, and attacks all turned out well. Alternatively, the way I made the terrain caused a lot of collision errors that I feel I fixed in later projects. 
-					</p>
-					<div class="project-body">
-						<div class="project-embed">
-							<div class="embed-wrap">
-								<iframe src="https://www.youtube.com/embed/rdVT3jwUMQI" title="Catnip Criminal: Speedrun" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-							</div>
-							<div class="embed-wrap">
-								<iframe width="552" height="167" frameborder="0" src="https://itch.io/embed/2780071"><a href="https://chickennuggetprime.itch.io/catnip-criminal">Catnip Criminal</a></iframe>
-							</div>
-						</div>
-						<div class="project-actions">
-							<div class="project-tags">
-								<span class="tag">Unity</span>
-								<span class="tag">2D</span>
-								<span class="tag">Solo</span>
-								<span class="tag">Platformer</span>
-								<span class="tag">Hack'n'Slash</span>
-								<span class="tag">Montgomery College</span>
-							</div>
-							<a class="cta-button primary" href="https://chickennuggetprime.itch.io/catnip-criminal" target="_blank" rel="noopener noreferrer">Play on itch.io</a>
-						</div>
-					</div>
-				</article>
-				<article class="project-card">
-					<div class="project-header">
-						<div>
-							<h4>FreezR-Burn</h4>
-							<p class="project-subtitle">Solo | Unity 2D</p>
-						</div>
-						<span class="project-year">2025</span>
-					</div>
-					<p class="project-description">This project, I applied a lot of what I learned from <a href="pages/projects.html#catnip-criminal">Catnip Criminal</a> and the gameplay is much smoother. A lot less collsion boxes were used for terrain tiles, enemies spawned pseudo-randomly, and the player was given options to customize their experience (controls and sound).</p>
-					<div class="project-body">
-						<div class="project-embed">
-							<div class="embed-wrap">
-								<iframe src="https://www.youtube.com/embed/46uiu7GMymo" title="FreezR-Burn Showcase + Walkthrough" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-							</div>
-						</div>
-						<div class="project-actions">
-							<div class="project-tags">
-								<span class="tag">Unity</span>
-								<span class="tag">2D</span>
-								<span class="tag">Platformer</span>
-								<span class="tag">Hack'n'Slash</span>
-								<span class="tag">University of Baltimore</span>
-							</div>
-							<a class="cta-button" href="https://docs.google.com/document/d/1O6h6tzzwibSC8hyhrvHvFsMnS9JlAKzaH1sHQv_SZjg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">GDD</a>
-						</div>
-					</div>
-				</article>
-				<article class="project-card">
-					<div class="project-header">
-						<div>
-							<h4>Urban Engines: Baltimore Drift</h4>
-							<p class="project-subtitle">Team | Unity | 95% code contribution | Group 2D</p>
-						</div>
-						<span class="project-year">2025</span>
-					</div>
-					<p class="project-description">This game is the first project where I worked collaboratively with others (4 others specifically) to create a game. Furthermore, this game was created in response to <a href="https://b360baltimore.org/" target="_blank" rel="noopener noreferrer">B-360's</a> request for a game that was both educational and fun.<br>
-					Though this was a group project, the rest of my team was art focused. While they did help a little, this left me in charge of most of the code behind the game. The main challenge with this game was surprisingly the physics of the side-scroller (fun) section. In past projects, I would normally have a character that would stop the instant the forward/backward control wasn't being pressed however for this game, we wanted the bike keep moving if the player stopped pressing a directional control.
-					</p>
-					<div class="project-body">
-						<div class="project-embed media-carousel compact-media" aria-label="Baltimore Drift media gallery">
-							<div class="media-stage">
-								<div class="embed-wrap media-slide is-active" data-media-title="Poster Media">
-									<img class="project-image" controls preload="metadata" src="media/baltDrift.png" type="image/png"></img>
-								</div>
-							</div>
-							<div class="media-controls" aria-label="Media gallery controls">
-								<button class="media-button media-prev" type="button" aria-label="Previous media">&lsaquo;</button>
-								<p class="media-caption" aria-live="polite">Poster Media</p>
-								<button class="media-button media-next" type="button" aria-label="Next media">&rsaquo;</button>
-							</div>
-						</div>
-						<div class="project-actions">
-							<div class="project-tags">
-								<span class="tag">Unity 2D</span>
-								<span class="tag">Group</span>
-								<span class="tag">Community-Focused Design</span>
-								<span class="tag">Drag'n'Drop</span>
-								<span class="tag">Side-Scroller</span>
-								<span class="tag">B360</span>
-								<span class="tag">University of Baltimore</span>
-							</div>
-							<a class="cta-button" href="https://docs.google.com/document/d/1xGjw3XlNns646ASQZ-5f9fw0waR5Laa9ezNbfbkbyRg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">GDD</a>
-							<a class="cta-button primary" href="https://github.com/PrimeNuggets/Full-Throttle--Baltimore-Drift/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Download</a>
-						</div>
-					</div>
-				</article>
-			</section>
+			<section class="project-subsection" id="highlight-projects" aria-label="Highlighted projects"></section>
+			<noscript><p>Enable JavaScript to view the about text and project highlights.</p></noscript>
 			<h2 id="facts">Key Facts</h2>
 			<section class="facts-grid">
 				<article class="fact-card">
 					<p class="fact-label">Location</p>
 					<p class="fact-value">Rockville, Maryland, USA</p>
 				</article>
-				<!-- Redudant Info
-				<article class="fact-card">
-					<p class="fact-label">Nationality</p>
-					<p class="fact-value">American (birth)</p>
-				</article-->
 				<article class="fact-card">
 					<p class="fact-label">Coding Experience</p>
 					<p class="fact-value">10+ years</p>
@@ -201,4 +91,7 @@
 	</body>
 	<script src='js/headingLoader.js'></script>
 	<script src='js/navLoader.js'></script>
+	<script src='js/projects.js'></script>
+	<script src='js/projectRenderer.js'></script>
+	<script src='js/media.js'></script>
 </html>
