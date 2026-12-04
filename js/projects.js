@@ -75,7 +75,8 @@ const projects = [
         'Project Date': {
             'Start': null, // Date not recorded yet
         },
-        'Media': [],
+        'Media': [
+        ],
     },
     {
         'Name': 'M.U.G.E.N Character: Raven',
@@ -137,7 +138,7 @@ const projects = [
         'Name': 'M.U.G.E.N Character: Satsuki Kiryuin',
         'ID': 'projects:satsuki',
         'Engine': ['Ikemen'],
-        'Tags': ['2D', 'Mod', 'Highlight'],
+        'Tags': ['2D', 'Mod'],
         'Team': 1,
         'Description': '',
         'Links': [
